@@ -1,5 +1,5 @@
 Creates a word square using the provided dictionary
-===
+***
 INPUT:  
 
     cat
